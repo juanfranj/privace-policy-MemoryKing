@@ -167,10 +167,10 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> January 18, 2025</p>
+        <p class="last-updated"><strong>Last Updated:</strong> November 5, 2026</p>
 
         <div class="highlight-box">
-            <p><strong>MemoryKing</strong> is a memory card matching game developed to provide entertainment and mental exercise. We are committed to protecting your privacy and being transparent about how we collect and use information.</p>
+            <p><strong>MemoryKing</strong> (listed as «Memory Games for Adults: Match» and «Juegos de Memoria: Parejas») is a memory card matching game for Android and iOS (iPhone and iPad), developed to provide entertainment and mental exercise. We are committed to protecting your privacy and being transparent about how we collect and use information.</p>
         </div>
 
         <h2>1. Developer Information</h2>
@@ -189,7 +189,7 @@
             <li><strong>User Preferences:</strong> Sound settings, music settings, language selection, and notification preferences</li>
             <li><strong>Timestamps:</strong> Last time each level was played</li>
         </ul>
-        <p>This data is stored using Android's Room database and DataStore, and remains private to your device. When you uninstall the app, all this data is permanently deleted.</p>
+        <p>This data is stored in a local database and settings file on your device (Android or iOS), and remains private to it. When you uninstall the app, all this data is permanently deleted.</p>
 
         <h3>2.2 Information Collected by Third-Party Services</h3>
         <p>MemoryKing uses third-party services to provide functionality and improve the app experience. These services may automatically collect certain information:</p>
@@ -198,14 +198,16 @@
         <p>We use Google AdMob to display advertisements. AdMob automatically collects:</p>
         <ul>
             <li><strong>IP address</strong> - Used to determine general location and serve region-appropriate ads</li>
-            <li><strong>Device identifiers</strong> - Android Advertising ID (a unique, user-resettable ID for advertising)</li>
+            <li><strong>Device identifiers</strong> - On Android, the Android Advertising ID (a unique, user-resettable ID for advertising). On iOS, the Identifier for Advertisers (IDFA) only if you allow it in Apple's App Tracking Transparency prompt; otherwise ads are served without it</li>
+            <li><strong>Approximate location</strong> - Derived from the IP address, never precise GPS location</li>
             <li><strong>Device information</strong> - Model, operating system version, screen size, and screen resolution</li>
             <li><strong>Ad interaction data</strong> - Which ads you view, click, and how long you view them</li>
             <li><strong>Diagnostic information</strong> - App crashes related to ads, ad load times, for fraud prevention</li>
         </ul>
         <p><strong>Purpose:</strong> To serve relevant advertisements and prevent ad fraud.</p>
         <p><strong>Data Transmission:</strong> All data is encrypted in transit using TLS (HTTPS).</p>
-        <p><strong>Your Control:</strong> You can opt out of personalized ads in your Android device settings (Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization) or reset your advertising ID at any time.</p>
+        <p><strong>Consent:</strong> In the European Economic Area, the United Kingdom and Switzerland, the app shows a consent form (Google User Messaging Platform) before any ad is requested. You can change your choice at any time in the app: Settings &gt; Ads and data &gt; Privacy options.</p>
+        <p><strong>Your Control:</strong> On Android, you can opt out of personalized ads (Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization) or reset your advertising ID at any time. On iPhone and iPad, you can allow or deny tracking for this app in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
         <p><strong>Learn more:</strong> <a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob Privacy Policy</a></p>
 
         <h4>Firebase Analytics</h4>
@@ -234,11 +236,12 @@
         <p><strong>Learn more:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy and Security</a></p>
 
         <h3>2.3 Permissions We Request</h3>
-        <p>MemoryKing requests the following Android permissions:</p>
+        <p>On Android, MemoryKing requests the following permissions:</p>
         <ul>
             <li><strong>INTERNET:</strong> Required to display advertisements and send analytics data to Firebase</li>
             <li><strong>ACCESS_NETWORK_STATE:</strong> Required to check if you have an internet connection before loading ads</li>
         </ul>
+        <p>On iOS, the only permission the app asks for is App Tracking Transparency (whether ads may use the IDFA). The game works the same whether you allow it or not.</p>
 
         <div class="highlight-box">
             <p><strong>What We Do NOT Request:</strong></p>
@@ -357,7 +360,7 @@
 
         <p>We do not knowingly collect personal information from children under 13. The app is designed for a general audience and complies with the Children's Online Privacy Protection Act (COPPA).</p>
 
-        <p><strong>If you are a parent or guardian</strong> and you become aware that your child under 13 has provided us with personal information without your consent, please contact us immediately at [YOUR EMAIL]. If we become aware that we have collected personal information from a child under 13 without verification of parental consent, we will take immediate steps to delete that information from our servers and instruct our third-party service providers to do the same.</p>
+        <p><strong>If you are a parent or guardian</strong> and you become aware that your child under 13 has provided us with personal information without your consent, please contact us immediately at juanfrandevs@gmail.com. If we become aware that we have collected personal information from a child under 13 without verification of parental consent, we will take immediate steps to delete that information from our servers and instruct our third-party service providers to do the same.</p>
 
         <div class="highlight-box">
             <p><strong>For Parents and Guardians:</strong></p>
@@ -410,7 +413,15 @@
             <li>Enable <strong>"Opt out of Ads Personalization"</strong></li>
         </ol>
 
-        <p><strong>To reset your Advertising ID:</strong></p>
+        <p><strong>On iPhone and iPad:</strong></p>
+        <ol>
+            <li>Open <strong>Settings</strong></li>
+            <li>Go to <strong>Privacy &amp; Security</strong> &gt; <strong>Tracking</strong></li>
+            <li>Turn off tracking for MemoryKing (or «Allow Apps to Request to Track»)</li>
+        </ol>
+        <p>In the EEA, the UK and Switzerland you can also change your ad consent in the app: Settings &gt; Ads and data &gt; Privacy options.</p>
+
+        <p><strong>To reset your Advertising ID (Android):</strong></p>
         <ol>
             <li>Open your device <strong>Settings</strong></li>
             <li>Go to <strong>Google</strong> &gt; <strong>Ads</strong></li>
@@ -431,7 +442,7 @@
         <h3>8.5 Deleting Your Data</h3>
         <p>To delete all data associated with MemoryKing:</p>
         <ol>
-            <li><strong>Local data:</strong> Uninstall the app or go to Android Settings &gt; Apps &gt; MemoryKing &gt; Storage &gt; Clear Data</li>
+            <li><strong>Local data:</strong> Uninstall the app, or use «Delete progress» in the app settings. On Android you can also go to Settings &gt; Apps &gt; MemoryKing &gt; Storage &gt; Clear Data</li>
             <li><strong>Third-party data:</strong> Contact us at juanfrandevs@gmail.com and request deletion of data held by AdMob, Firebase Analytics, and Crashlytics. We will coordinate with Google to delete this data.</li>
         </ol>
 
@@ -458,7 +469,7 @@
         <ul>
             <li><strong>First-party identifiers:</strong> Firebase generates anonymous app instance IDs to track app sessions and analytics.</li>
             <li><strong>Third-party cookies:</strong> AdMob and its advertising partners may set cookies to serve personalized ads and measure ad performance.</li>
-            <li><strong>Device identifiers:</strong> Android Advertising ID (AAID) is used by AdMob for advertising purposes. This is a unique, user-resettable identifier.</li>
+            <li><strong>Device identifiers:</strong> Android Advertising ID (AAID) on Android, and on iOS the IDFA only if you allow tracking, are used by AdMob for advertising purposes. Both are user-resettable identifiers.</li>
             <li><strong>Local storage:</strong> Firebase may use local storage on your device to cache data and improve performance.</li>
         </ul>
 
@@ -467,6 +478,7 @@
             <li><strong>Opt out of personalized ads:</strong> Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization (this limits cookie-based ad tracking)</li>
             <li><strong>Reset Advertising ID:</strong> Settings &gt; Google &gt; Ads &gt; Reset advertising ID (this resets all ad tracking)</li>
             <li><strong>Clear app data:</strong> Settings &gt; Apps &gt; MemoryKing &gt; Storage &gt; Clear Data (this removes all local tracking)</li>
+            <li><strong>iPhone and iPad:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking (allow or deny tracking for this app)</li>
         </ul>
 
         <p><strong>Learn more:</strong> <a href="https://policies.google.com/technologies/cookies" target="_blank">How Google Uses Cookies</a></p>
