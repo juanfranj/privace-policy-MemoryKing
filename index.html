@@ -167,7 +167,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> November 5, 2026</p>
+        <p class="last-updated"><strong>Last Updated:</strong> November 20, 2026</p>
 
         <div class="highlight-box">
             <p><strong>MemoryKing</strong> (listed as «Memory Games for Adults: Match» and «Juegos de Memoria: Parejas») is a memory card matching game for Android and iOS (iPhone and iPad), developed to provide entertainment and mental exercise. We are committed to protecting your privacy and being transparent about how we collect and use information.</p>
@@ -183,13 +183,14 @@
         <h2>2. Information We Collect</h2>
 
         <h3>2.1 Information Stored Locally on Your Device</h3>
-        <p>MemoryKing stores the following information <strong>locally on your device only</strong>. This data is never transmitted to our servers or any third parties:</p>
+        <p>MemoryKing stores the following information <strong>locally on your device</strong>. We have no servers, and this data is not sent to us or to third parties, except for the anonymous analytics events described in section 2.2 and in the reminder paragraph below:</p>
         <ul>
-            <li><strong>Game Progress:</strong> Levels completed, stars earned, best scores, and best completion times</li>
-            <li><strong>User Preferences:</strong> Sound settings, music settings, language selection, and notification preferences</li>
+            <li><strong>Game Progress:</strong> Levels completed, stars earned, best scores, best completion times, and your daily practice streak, rest days and the days you practiced</li>
+            <li><strong>User Preferences:</strong> Sound settings, music settings, language selection, display options (such as large cards), and whether the daily reminder is on and at what time</li>
             <li><strong>Timestamps:</strong> Last time each level was played</li>
         </ul>
-        <p>This data is stored in a local database and settings file on your device (Android or iOS), and remains private to it. When you uninstall the app, all this data is permanently deleted.</p>
+        <p>This data is stored in a local database and settings file on your device (Android or iOS), and remains private to it. When you uninstall the app, this data is deleted from your device. If you use your device's own backup (Android backup to your Google account, or an iCloud or computer backup on iPhone and iPad), the operating system may include it in that backup; this is controlled by your device settings, not by us.</p>
+        <p><strong>Optional reminder (local notifications).</strong> If you turn on the daily practice reminder, the app schedules local notifications on your device at the time you choose. They are created and shown by your phone or tablet: there is no server and no push token. As with the rest of the app's analytics, Firebase Analytics may record, without your name or contact details, when the reminder is offered, turned on or off, and the time you chose. You can change the time or turn the reminder off in Settings &gt; Reminder, or block notifications in your device settings.</p>
 
         <h3>2.2 Information Collected by Third-Party Services</h3>
         <p>MemoryKing uses third-party services to provide functionality and improve the app experience. These services may automatically collect certain information:</p>
@@ -240,12 +241,19 @@
         <ul>
             <li><strong>INTERNET:</strong> Required to display advertisements and send analytics data to Firebase</li>
             <li><strong>ACCESS_NETWORK_STATE:</strong> Required to check if you have an internet connection before loading ads</li>
+            <li><strong>POST_NOTIFICATIONS:</strong> Only asked if you turn on the optional daily reminder, to show it</li>
+            <li><strong>RECEIVE_BOOT_COMPLETED:</strong> To schedule the reminder again after the device restarts, only if it is on</li>
+            <li><strong>BILLING:</strong> For the optional one-time purchase that removes ads, handled by Google Play</li>
+            <li><strong>WAKE_LOCK and FOREGROUND_SERVICE:</strong> Added by Android's WorkManager library, which the app uses to schedule the reminder</li>
+            <li><strong>AD_ID and ACCESS_ADSERVICES_* (ad ID, attribution, topics):</strong> Added by the Google Mobile Ads SDK, to use the Advertising ID and Android's Privacy Sandbox for ads as described in section 2.2</li>
+            <li><strong>BIND_GET_INSTALL_REFERRER_SERVICE:</strong> Added by Firebase, to know which store page an install came from</li>
         </ul>
-        <p>On iOS, the only permission the app asks for is App Tracking Transparency (whether ads may use the IDFA). The game works the same whether you allow it or not.</p>
+        <p>None of these show a permission dialog except notifications, which Android asks for only when you turn on the reminder.</p>
+        <p>On iOS, the app asks for App Tracking Transparency (whether ads may use the IDFA) and, only if you turn on the optional daily reminder, permission to show notifications. The game works the same whether you allow them or not.</p>
 
         <div class="highlight-box">
             <p><strong>What We Do NOT Request:</strong></p>
-            <p>We do not request access to your camera, precise location, contacts, microphone, photos, calendar, SMS, phone calls, or any other sensitive permissions. MemoryKing only needs basic internet access to function.</p>
+            <p>We do not request access to your camera, precise location, contacts, microphone, photos, calendar, SMS, phone calls, or any other sensitive permissions. MemoryKing only needs basic internet access to function; notifications are optional and only requested if you turn on the reminder.</p>
         </div>
 
         <h2>3. How We Use Information</h2>
@@ -389,7 +397,7 @@
             <li><strong>Right to Lodge a Complaint:</strong> You can file a complaint with your local data protection authority if you believe your rights have been violated.</li>
         </ul>
 
-        <p><strong>How to exercise your rights:</strong> Contact us at [YOUR EMAIL] with your request. We will respond within 30 days (as required by GDPR). We may ask you to verify your identity before processing your request.</p>
+        <p><strong>How to exercise your rights:</strong> Contact us at juanfrandevs@gmail.com with your request. We will respond within 30 days (as required by GDPR). We may ask you to verify your identity before processing your request.</p>
 
         <h3>8.2 CCPA Rights (California Users)</h3>
         <p>If you are a California resident, you have the following rights under the California Consumer Privacy Act (CCPA):</p>
@@ -401,7 +409,7 @@
             <li><strong>Right to Non-Discrimination:</strong> You will not be discriminated against for exercising your privacy rights. We will not deny service, charge different prices, or provide a different level of quality for exercising your rights.</li>
         </ul>
 
-        <p><strong>How to exercise your rights:</strong> Contact us at [YOUR EMAIL] with the subject line "CCPA Request". We will verify your identity and respond within 45 days.</p>
+        <p><strong>How to exercise your rights:</strong> Contact us at juanfrandevs@gmail.com with the subject line "CCPA Request". We will verify your identity and respond within 45 days.</p>
 
         <h3>8.3 Advertising Choices</h3>
         <p><strong>You can control personalized advertising:</strong></p>
@@ -528,7 +536,7 @@
         <div class="contact-section">
             <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
 
-            <p><strong>Email:</strong> [YOUR EMAIL ADDRESS]</p>
+            <p><strong>Email:</strong> juanfrandevs@gmail.com</p>
             <p><strong>Response Time:</strong> We aim to respond to all inquiries within 7 business days.</p>
 
             <p><strong>Mailing Address:</strong><br>
@@ -561,7 +569,7 @@
         </ul>
 
         <div class="highlight-box">
-            <p><strong>Data Controller:</strong> [YOUR NAME OR COMPANY NAME]</p>
+            <p><strong>Data Controller:</strong> juanfranDevs (Málaga, Spain)</p>
             <p><strong>Data Protection Officer:</strong> Not applicable (not required for apps of this size and scope)</p>
             <p><strong>EU Representative:</strong> Not applicable (developer not subject to GDPR Article 27)</p>
         </div>
@@ -597,9 +605,9 @@
 
         <h2>17. Jurisdiction and Governing Law</h2>
 
-        <p>This Privacy Policy is governed by and construed in accordance with the laws of [YOUR COUNTRY/STATE], without regard to its conflict of law provisions.</p>
+        <p>This Privacy Policy is governed by and construed in accordance with the laws of Spain, without regard to its conflict of law provisions.</p>
 
-        <p>Any disputes arising from or relating to this Privacy Policy or your use of MemoryKing shall be resolved in the courts of [YOUR JURISDICTION], and you consent to the jurisdiction of such courts.</p>
+        <p>Any disputes arising from or relating to this Privacy Policy or your use of MemoryKing shall be resolved in the courts of Málaga, Spain, and you consent to the jurisdiction of such courts.</p>
 
         <p>However, nothing in this section limits your statutory rights as a consumer under applicable consumer protection laws, including GDPR and CCPA.</p>
 
